@@ -129,6 +129,13 @@ p.lead{font-size:clamp(17px,1.6vw,21px);color:var(--ink2);line-height:1.8;max-wi
 }
 @media (max-width:560px){.cards,.stats,.asks{grid-template-columns:1fr}}
 @media print{html{scroll-snap-type:none}section{min-height:auto;page-break-after:always}.rv{opacity:1;transform:none}#top,#dots,#bar,.hint{display:none}}
+.feedbtn{display:inline-flex;margin-top:22px;padding:14px 26px;border-radius:999px;background:linear-gradient(90deg,var(--blue),var(--cyan));color:#fff;font-weight:800;font-size:17px;text-decoration:none;box-shadow:0 12px 28px -10px rgba(1,90,172,.6);transition:transform .2s}
+.feedbtn:hover{transform:translateY(-2px)}
+.feedcta{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:18px;padding:22px 26px;text-decoration:none;color:var(--navy)}
+.feedcta b{display:block;font-size:20px;font-weight:900;margin:2px 0 4px}
+.feedcta span{color:var(--ink2);font-size:14.5px}
+.feedcta em{font-style:normal;flex:none;padding:12px 22px;border-radius:999px;background:var(--navy);color:#fff;font-weight:800}
+@media(max-width:600px){.feedcta{flex-direction:column;align-items:flex-start}}
 </style>
 </head>
 <body>
@@ -143,6 +150,7 @@ p.lead{font-size:clamp(17px,1.6vw,21px);color:var(--ink2);line-height:1.8;max-wi
  <h1 class="rv">جاهزين…<br><em>والخطة واضحة.</em></h1>
  <p class="lead rv" style="margin-top:18px">وش أنجزنا خلال 15 يوم، ووين وصلت الجاهزية، وكيف بنمشي لين يوم الإطلاق، في خمس مراحل.</p>
  <div class="tag rv"><span class="chip hot">الإطلاق المتوقع: 20 ديسمبر 2026</span><span class="chip">وبحد أقصى نهاية ديسمبر</span><span class="chip">مجانًا شهرين + مزايا لأول 50</span></div>
+ <a class="feedbtn rv" href="https://oooooooot1.github.io/eazybim-feed/" target="_blank" rel="noopener">📱 شوف الحساب كامل كأنه نازل ←</a>
 </div><span class="hint">اسحب للأسفل ↓</span></section>
 
 <!-- 2. summary -->
@@ -150,7 +158,7 @@ p.lead{font-size:clamp(17px,1.6vw,21px);color:var(--ink2);line-height:1.8;max-wi
  <div class="kicker rv">الزبدة</div>
  <h2 class="rv">الصورة كاملة في <em>3 محاور</em></h2>
  <div class="three">
-  <div class="glass rv"><div class="num">1</div><h3>أنجزنا</h3><p>+30 مقطع ريلز (21 منها نهائي)، و+50 تصميم بين بوسترات وكاروسيلات وإنفوجرافيك، والحسابات جاهزة، والصفحة الرئيسية للمنصة جاهزة، والحملة التسويقية مؤسَّسة.</p></div>
+  <div class="glass rv"><div class="num">1</div><h3>أنجزنا</h3><p>+30 مقطع ريلز (22 منها نهائي)، و+70 تصميم بين بوسترات وكاروسيلات وإنفوجرافيك وهايلايت، والحسابات جاهزة، والصفحة الرئيسية للمنصة جاهزة، والحملة التسويقية مؤسَّسة.</p></div>
   <div class="glass rv"><div class="num">2</div><h3>طوّرنا المنصة</h3><p>أخذنا ملاحظات مهندسين، ونظام التشغيل تحوّل من «جروب» إلى نظام تشغيل احترافي. والطاقة الشمسية وأنابيب الغاز قيد التطوير.</p></div>
   <div class="glass rv"><div class="num">3</div><h3>الخطوة الجاية</h3><p>خطة من 5 مراحل لين الإطلاق 20 ديسمبر. نحتاج اعتماد المحتوى للنشر، وتفعيل حسابات البزنس (بطاقة بنكية)، وتأكيد المشاهير.</p></div>
  </div>
@@ -161,10 +169,10 @@ p.lead{font-size:clamp(17px,1.6vw,21px);color:var(--ink2);line-height:1.8;max-wi
  <div class="kicker rv">آخر 15 يوم</div>
  <h2 class="rv">وش <em>أنجزنا</em>؟</h2>
  <div class="stats">
-  <div class="glass stat rv"><div class="n" data-to="30" data-plus>0</div><div class="l">مقطع ريلز</div><div class="s">21 نهائي جاهز للنشر بالغلاف والكابشن</div></div>
-  <div class="glass stat rv"><div class="n" data-to="13">0</div><div class="l">كاروسيل</div><div class="s">تعريفي، توعوي، تيك توك، و«من نحن»</div></div>
-  <div class="glass stat rv"><div class="n" data-to="18">0</div><div class="l">بوستر ومنشور</div><div class="s">منها 3 بوسترات إطلاق «كن من الأوائل»</div></div>
-  <div class="glass stat rv"><div class="n" data-to="16">0</div><div class="l">إنفوجرافيك وهايلايت</div><div class="s">5 إنفوجرافيك و11 غلاف هايلايت</div></div>
+  <div class="glass stat rv"><div class="n" data-to="30" data-plus>0</div><div class="l">مقطع ريلز</div><div class="s">22 نهائي جاهز للنشر بالغلاف والكابشن</div></div>
+  <div class="glass stat rv"><div class="n" data-to="15">0</div><div class="l">كاروسيل</div><div class="s">تعريفي، توعوي، تيك توك، و«من نحن»</div></div>
+  <div class="glass stat rv"><div class="n" data-to="45">0</div><div class="l">بوستر ومنشور</div><div class="s">بوسترات وإنفوجرافيك ومنشورات، منها 3 بوسترات إطلاق</div></div>
+  <div class="glass stat rv"><div class="n" data-to="11">0</div><div class="l">غلاف هايلايت</div><div class="s">8 للحساب و3 لـ«من نحن»</div></div>
  </div>
  <div class="list">
   <div class="rv">الحسابات جاهزة (بانتظار الاعتماد قبل أول نشر)</div>
@@ -187,6 +195,10 @@ p.lead{font-size:clamp(17px,1.6vw,21px);color:var(--ink2);line-height:1.8;max-wi
  <div class="gal" id="g2" hidden>
   <img src="assets/s1.jpg" alt="كن من الأوائل"><img src="assets/s2.jpg" alt="وين تروح فلوس مشروعك"><img src="assets/s3.jpg" alt="بوستر استعارة"><img src="assets/s4.jpg" alt="خط واحد مشروع كامل"><img src="assets/s5.jpg" alt="تعال آخذك في جولة"><img src="assets/s6.jpg" alt="من سبق لبق">
  </div>
+
+ <a class="feedcta glass rv" href="https://oooooooot1.github.io/eazybim-feed/" target="_blank" rel="noopener">
+  <div><div class="kicker">معاينة الحساب قبل النشر</div><b>كل المحتوى بالترتيب المقترح، كأنه نازل في انستقرام</b>
+  <span>85 منشور · 25 ريلز · 15 كاروسيل · هايلايت تنفتح كستوري</span></div><em>افتح الحساب ←</em></a>
 </div></section>
 
 <!-- 5. platform + partners -->
