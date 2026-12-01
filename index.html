@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>eazyBIM | جاهزية الانطلاق وخطة الإطلاق</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0E223C;--blue:#015AAC;--cyan:#22C3E0;--sky:#7FDCFF;--gray:#CFDBE8;--ink2:#4a5d75;--bg:#F5F9FD}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-snap-type:y mandatory;scroll-behavior:smooth}
+body{font-family:Cairo,Tahoma,sans-serif;color:var(--navy);background:var(--bg);overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-2;
+ background-image:linear-gradient(rgba(1,90,172,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(1,90,172,.05) 1px,transparent 1px);background-size:44px 44px}
+body::after{content:"";position:fixed;inset:-20%;z-index:-1;pointer-events:none;
+ background:radial-gradient(40% 35% at 85% 10%,rgba(127,220,255,.35),transparent 70%),radial-gradient(35% 30% at 10% 90%,rgba(34,195,224,.18),transparent 70%)}
+section{min-height:100vh;scroll-snap-align:start;display:flex;flex-direction:column;justify-content:center;padding:72px 7vw 64px;position:relative}
+.wrap{max-width:1180px;width:100%;margin:0 auto}
+.kicker{display:inline-block;font-weight:700;color:var(--blue);font-size:15px;letter-spacing:.3px;margin-bottom:10px}
+.kicker b{color:var(--cyan)}
+h1{font-size:clamp(38px,6vw,76px);font-weight:900;line-height:1.15}
+h2{font-size:clamp(28px,4vw,48px);font-weight:900;line-height:1.2;margin-bottom:28px}
+h2 em,h1 em{font-style:normal;background:linear-gradient(90deg,var(--blue),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+p.lead{font-size:clamp(17px,1.6vw,21px);color:var(--ink2);line-height:1.8;max-width:760px}
+.glass{background:rgba(255,255,255,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(207,219,232,.9);border-radius:22px;box-shadow:0 10px 40px -18px rgba(14,34,60,.25)}
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.in .rv{opacity:1;transform:none}
+.in .rv:nth-child(2){transition-delay:.08s}.in .rv:nth-child(3){transition-delay:.16s}.in .rv:nth-child(4){transition-delay:.24s}.in .rv:nth-child(5){transition-delay:.32s}.in .rv:nth-child(6){transition-delay:.4s}
+/* nav */
+#top{position:fixed;top:0;inset-inline:0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:12px 4vw;background:rgba(245,249,253,.8);backdrop-filter:blur(10px);border-bottom:1px solid rgba(207,219,232,.7)}
+#top img{height:30px}
+#top .date{font-size:13px;font-weight:700;color:var(--ink2)}
+#bar{position:fixed;top:0;right:0;height:3px;background:linear-gradient(90deg,var(--cyan),var(--blue));z-index:30;width:0}
+#dots{position:fixed;left:18px;top:50%;transform:translateY(-50%);z-index:20;display:flex;flex-direction:column;gap:10px}
+#dots a{width:10px;height:10px;border-radius:50%;background:var(--gray);transition:.3s}
+#dots a.on{background:var(--blue);height:26px;border-radius:6px}
+/* cover */
+.cover .logo{height:clamp(70px,10vw,120px);margin-bottom:34px}
+.cover .tag{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.chip{padding:10px 18px;border-radius:999px;font-weight:700;font-size:15px;background:#fff;border:1px solid var(--gray)}
+.chip.hot{background:var(--navy);color:#fff;border:0}
+.hint{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);font-size:13px;color:var(--ink2);animation:bob 1.8s infinite}
+@keyframes bob{50%{transform:translate(-50%,6px)}}
+/* summary 3 */
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.three .glass{padding:28px 26px}
+.num{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-weight:900;font-size:22px;color:#fff;background:linear-gradient(135deg,var(--blue),var(--cyan));margin-bottom:16px}
+.three h3{font-size:22px;font-weight:800;margin-bottom:10px}
+.three p{color:var(--ink2);line-height:1.8;font-size:16px}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.stat{padding:26px 22px}
+.stat .n{font-size:clamp(40px,4.4vw,60px);font-weight:900;line-height:1;background:linear-gradient(90deg,var(--blue),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat .l{font-weight:800;margin-top:10px;font-size:17px}
+.stat .s{color:var(--ink2);font-size:14px;margin-top:4px;line-height:1.6}
+.list{display:grid;grid-template-columns:repeat(2,1fr);gap:12px 28px;margin-top:26px}
+.list div{display:flex;gap:10px;align-items:flex-start;font-size:16px;line-height:1.7}
+.list div::before{content:"✓";flex:none;width:24px;height:24px;border-radius:8px;background:rgba(34,195,224,.15);color:var(--blue);display:grid;place-items:center;font-weight:900;font-size:13px;margin-top:3px}
+/* gallery */
+.tabs{display:flex;gap:10px;margin-bottom:22px}
+.tabs button{font:inherit;font-weight:700;padding:9px 20px;border-radius:999px;border:1px solid var(--gray);background:#fff;cursor:pointer;color:var(--navy)}
+.tabs button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.gal{display:flex;gap:16px;overflow-x:auto;padding:6px 2px 18px;scroll-snap-type:x mandatory}
+.gal img{height:min(52vh,460px);border-radius:16px;box-shadow:0 14px 34px -16px rgba(14,34,60,.45);scroll-snap-align:start;flex:none;transition:transform .3s}
+.gal img:hover{transform:translateY(-6px)}
+.gal[hidden]{display:none}
+/* status cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{padding:24px}
+.card h3{font-size:19px;font-weight:800;margin:8px 0 8px}
+.card p{color:var(--ink2);font-size:15px;line-height:1.75}
+.badge{display:inline-block;font-size:12.5px;font-weight:800;padding:4px 12px;border-radius:999px}
+.b-done{background:#dcf5ea;color:#0b7a4b}.b-wait{background:#fff2d6;color:#9a6400}.b-dev{background:#e3efff;color:var(--blue)}
+.sub{font-size:20px;font-weight:800;margin:30px 0 14px}
+/* readiness */
+.ready{display:flex;flex-direction:column;gap:16px}
+.row{padding:18px 22px;display:grid;grid-template-columns:150px 1fr 64px;gap:18px;align-items:center}
+.row .t{font-weight:800;font-size:18px}
+.row .d{font-size:14px;color:var(--ink2);margin-top:8px;line-height:1.6;grid-column:2/4}
+.track{height:12px;border-radius:99px;background:#e6eef7;overflow:hidden}
+.fill{height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--cyan),var(--blue));transition:width 1.4s cubic-bezier(.2,.7,.2,1)}
+.row .p{font-weight:900;font-size:20px;color:var(--blue);text-align:left}
+.overall{display:flex;align-items:center;gap:26px;margin-bottom:24px}
+.ring{width:120px;height:120px;flex:none}
+.note{font-size:13px;color:var(--ink2);margin-top:14px}
+/* plan */
+.switch{display:inline-flex;background:#fff;border:1px solid var(--gray);border-radius:999px;padding:4px;margin-bottom:24px}
+.switch button{font:inherit;font-weight:700;font-size:14px;border:0;background:none;padding:8px 18px;border-radius:999px;cursor:pointer;color:var(--navy)}
+.switch button.on{background:var(--blue);color:#fff}
+.timeline{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;position:relative;margin-bottom:22px}
+.timeline::before{content:"";position:absolute;top:27px;right:8%;left:8%;height:3px;background:linear-gradient(90deg,var(--cyan),var(--blue));opacity:.35}
+.ph{background:none;border:0;font:inherit;cursor:pointer;color:var(--navy);display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;position:relative}
+.ph .c{width:56px;height:56px;border-radius:50%;background:#fff;border:3px solid var(--gray);display:grid;place-items:center;font-weight:900;font-size:22px;transition:.3s}
+.ph.on .c{background:linear-gradient(135deg,var(--blue),var(--cyan));color:#fff;border-color:transparent;transform:scale(1.1);box-shadow:0 8px 22px -6px rgba(1,90,172,.6)}
+.ph .nm{font-weight:800;font-size:15.5px}
+.ph .dt{font-size:13px;color:var(--ink2);font-weight:600}
+.ph.launch .c{border-color:var(--cyan)}
+.detail{padding:28px 30px;display:grid;grid-template-columns:1.2fr 1fr;gap:28px}
+.detail h3{font-size:24px;font-weight:900;margin-bottom:4px}
+.detail .goal{color:var(--blue);font-weight:700;margin-bottom:14px}
+.detail ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+.detail li{padding-right:20px;position:relative;line-height:1.7}
+.detail li::before{content:"";position:absolute;right:0;top:11px;width:8px;height:8px;border-radius:50%;background:var(--cyan)}
+.detail .side{background:linear-gradient(160deg,rgba(1,90,172,.06),rgba(34,195,224,.1));border-radius:16px;padding:20px}
+.detail .side h4{font-size:15px;font-weight:800;margin-bottom:10px}
+.detail .side p{font-size:15px;line-height:1.75;color:var(--ink2)}
+/* asks */
+.asks{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.ask{padding:20px 22px;display:flex;gap:16px;align-items:center}
+.ask .i{flex:none;width:44px;height:44px;border-radius:12px;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:900}
+.ask b{display:block;font-size:17px}
+.ask span{font-size:14px;color:var(--ink2)}
+.end{text-align:center;align-items:center}
+.end .logo{height:90px;margin:0 auto 26px}
+@media (max-width:900px){
+ .three,.cards,.stats,.asks{grid-template-columns:1fr 1fr}
+ .three{grid-template-columns:1fr}
+ .list{grid-template-columns:1fr}
+ .timeline{grid-template-columns:repeat(5,1fr);gap:4px}
+ .ph .nm{font-size:12.5px}.ph .dt{font-size:11px}.ph .c{width:44px;height:44px;font-size:18px}
+ .timeline::before{top:21px}
+ .detail{grid-template-columns:1fr}
+ .row{grid-template-columns:90px 1fr 50px;gap:10px}
+ #dots{display:none}
+ section{padding:80px 5vw 56px}
+}
+@media (max-width:560px){.cards,.stats,.asks{grid-template-columns:1fr}}
+@media print{html{scroll-snap-type:none}section{min-height:auto;page-break-after:always}.rv{opacity:1;transform:none}#top,#dots,#bar,.hint{display:none}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<header id="top"><img src="assets/logo.png" alt="eazyBIM"><span class="date">تقرير الجاهزية · 1 ديسمبر 2026</span></header>
+<nav id="dots"></nav>
+
+<!-- 1. cover -->
+<section class="cover" id="s-cover"><div class="wrap">
+ <img class="logo rv" src="assets/logo.png" alt="eazyBIM">
+ <div class="kicker rv">تقرير الإنجاز <b>·</b> وخطة الانطلاق</div>
+ <h1 class="rv">جاهزين…<br><em>والخطة واضحة.</em></h1>
+ <p class="lead rv" style="margin-top:18px">وش أنجزنا خلال 15 يوم، ووين وصلت الجاهزية، وكيف بنمشي لين يوم الإطلاق، في خمس مراحل.</p>
+ <div class="tag rv"><span class="chip hot">الإطلاق المتوقع: 20 ديسمبر 2026</span><span class="chip">وبحد أقصى نهاية ديسمبر</span><span class="chip">مجانًا شهرين + مزايا لأول 50</span></div>
+</div><span class="hint">اسحب للأسفل ↓</span></section>
+
+<!-- 2. summary -->
+<section id="s-sum"><div class="wrap">
+ <div class="kicker rv">الزبدة</div>
+ <h2 class="rv">الصورة كاملة في <em>3 محاور</em></h2>
+ <div class="three">
+  <div class="glass rv"><div class="num">1</div><h3>أنجزنا</h3><p>+30 مقطع ريلز (21 منها نهائي)، و+50 تصميم بين بوسترات وكاروسيلات وإنفوجرافيك، والحسابات جاهزة، والصفحة الرئيسية للمنصة جاهزة، والحملة التسويقية مؤسَّسة.</p></div>
+  <div class="glass rv"><div class="num">2</div><h3>طوّرنا المنصة</h3><p>أخذنا ملاحظات مهندسين، ونظام التشغيل تحوّل من «جروب» إلى نظام تشغيل احترافي. والطاقة الشمسية وأنابيب الغاز قيد التطوير.</p></div>
+  <div class="glass rv"><div class="num">3</div><h3>الخطوة الجاية</h3><p>خطة من 5 مراحل لين الإطلاق 20 ديسمبر. نحتاج اعتماد المحتوى للنشر، وتفعيل حسابات البزنس (بطاقة بنكية)، وتأكيد المشاهير.</p></div>
+ </div>
+</div></section>
+
+<!-- 3. achievements -->
+<section id="s-done"><div class="wrap">
+ <div class="kicker rv">آخر 15 يوم</div>
+ <h2 class="rv">وش <em>أنجزنا</em>؟</h2>
+ <div class="stats">
+  <div class="glass stat rv"><div class="n" data-to="30" data-plus>0</div><div class="l">مقطع ريلز</div><div class="s">21 نهائي جاهز للنشر بالغلاف والكابشن</div></div>
+  <div class="glass stat rv"><div class="n" data-to="13">0</div><div class="l">كاروسيل</div><div class="s">تعريفي، توعوي، تيك توك، و«من نحن»</div></div>
+  <div class="glass stat rv"><div class="n" data-to="18">0</div><div class="l">بوستر ومنشور</div><div class="s">منها 3 بوسترات إطلاق «كن من الأوائل»</div></div>
+  <div class="glass stat rv"><div class="n" data-to="16">0</div><div class="l">إنفوجرافيك وهايلايت</div><div class="s">5 إنفوجرافيك و11 غلاف هايلايت</div></div>
+ </div>
+ <div class="list">
+  <div class="rv">الحسابات جاهزة (بانتظار الاعتماد قبل أول نشر)</div>
+  <div class="rv">الصفحة الرئيسية للمنصة جاهزة (نهاري/ليلي، وزر واتساب)</div>
+  <div class="rv">الفكرة والحملة التسويقية مؤسَّسة كحملة ترويجية متكاملة</div>
+  <div class="rv">دليل هوية بصرية (37 صفحة) يمشي عليه أي مصمم</div>
+  <div class="rv">بداية سلسلة تعليمية: المقطع 1 و2 من 10 جاهزين</div>
+  <div class="rv">كل اللقطات من المنصة الحقيقية (40 مشروع مسجّل)</div>
+ </div>
+</div></section>
+
+<!-- 4. gallery -->
+<section id="s-gal"><div class="wrap">
+ <div class="kicker rv">نماذج من الشغل</div>
+ <h2 class="rv">شوف <em>بنفسك</em></h2>
+ <div class="tabs rv"><button class="on" data-g="g1">فيديوهات</button><button data-g="g2">تصاميم</button></div>
+ <div class="gal rv" id="g1">
+  <img src="assets/v1.jpg" alt="قصة سالم وسلمى"><img src="assets/v2.jpg" alt="من أول فكرة إلى التسليم"><img src="assets/v3.jpg" alt="الشخصية تعرّفك"><img src="assets/v4.jpg" alt="حتى على القمر"><img src="assets/v5.jpg" alt="رحلة بناء بيت العمر"><img src="assets/v6.jpg" alt="المخطط طفح كيله"><img src="assets/v7.jpg" alt="سلسلة 2D المقطع 1"><img src="assets/v8.jpg" alt="من أي جهاز">
+ </div>
+ <div class="gal" id="g2" hidden>
+  <img src="assets/s1.jpg" alt="كن من الأوائل"><img src="assets/s2.jpg" alt="وين تروح فلوس مشروعك"><img src="assets/s3.jpg" alt="بوستر استعارة"><img src="assets/s4.jpg" alt="خط واحد مشروع كامل"><img src="assets/s5.jpg" alt="تعال آخذك في جولة"><img src="assets/s6.jpg" alt="من سبق لبق">
+ </div>
+</div></section>
+
+<!-- 5. platform + partners -->
+<section id="s-plat"><div class="wrap">
+ <div class="kicker rv">المنصة والانتشار</div>
+ <h2 class="rv">طوّرنا المنصة… <em>وفتحنا أبواب الانتشار</em></h2>
+ <div class="cards">
+  <div class="glass card rv"><span class="badge b-done">تم</span><h3>نظام التشغيل</h3><p>انتقاد كبير من مهندس: «جروب، مو نظام تشغيل». انطوّر وصار نظام تشغيل احترافي.</p></div>
+  <div class="glass card rv"><span class="badge b-dev">قيد التطوير</span><h3>الطاقة الشمسية</h3><p>نظام جديد باقتراح المهندسين، يُضاف بعد الإطلاق.</p></div>
+  <div class="glass card rv"><span class="badge b-dev">قيد التطوير</span><h3>أنابيب الغاز</h3><p>نظام جديد باقتراح المهندسين، يُضاف بعد الإطلاق.</p></div>
+ </div>
+ <div class="sub rv">المشاهير والشراكات</div>
+ <div class="cards">
+  <div class="glass card rv"><span class="badge b-wait">ننتظر الرد</span><h3>المهندس عبدالغني</h3><p>انرسلت له المنصة.</p></div>
+  <div class="glass card rv"><span class="badge b-wait">ننتظر الرد</span><h3>القفاري</h3><p>انرسل لمساعده إيميل يشوف المنصة، عشان نعلن عنده.</p></div>
+  <div class="glass card rv"><span class="badge b-dev">جاري</span><h3>مشاهير محليين</h3><p>نبحث عن مشاهير محليين: استجابة أسرع وانتشار أقرب لجمهورنا.</p></div>
+ </div>
+</div></section>
+
+<!-- 6. readiness -->
+<section id="s-ready"><div class="wrap">
+ <div class="kicker rv">الجاهزية</div>
+ <h2 class="rv">وين <em>وصلنا</em>؟</h2>
+ <div class="overall rv">
+  <svg class="ring" viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" fill="none" stroke="#e6eef7" stroke-width="12"/><circle id="ringArc" cx="60" cy="60" r="50" fill="none" stroke="url(#gr)" stroke-width="12" stroke-linecap="round" stroke-dasharray="314" stroke-dashoffset="314" transform="rotate(-90 60 60)" style="transition:stroke-dashoffset 1.6s cubic-bezier(.2,.7,.2,1)"/><defs><linearGradient id="gr"><stop offset="0" stop-color="#22C3E0"/><stop offset="1" stop-color="#015AAC"/></linearGradient></defs><text id="ringTxt" x="60" y="68" text-anchor="middle" font-family="Cairo" font-weight="900" font-size="26" fill="#0E223C">0%</text></svg>
+  <div><div style="font-size:22px;font-weight:900">الجاهزية العامة للإطلاق</div><p class="lead" style="font-size:16px">متوسط المحاور الخمسة اللي طلبتها الإدارة.</p></div>
+ </div>
+ <div class="ready" id="ready"></div>
+ <p class="note">النِّسب تقديرية حسب الشغل المنجز اليوم، وتتحدّث كل أسبوع.</p>
+</div></section>
+
+<!-- 7. plan -->
+<section id="s-plan"><div class="wrap">
+ <div class="kicker rv">خطة الانطلاق</div>
+ <h2 class="rv">5 مراحل <em>لين يوم الإطلاق</em></h2>
+ <div class="switch rv"><button class="on" data-l="20">الإطلاق 20 ديسمبر</button><button data-l="31">لو تأخر لنهاية ديسمبر</button></div>
+ <div class="timeline rv" id="tl"></div>
+ <div class="glass detail rv" id="det"></div>
+</div></section>
+
+<!-- 8. asks -->
+<section id="s-ask"><div class="wrap">
+ <div class="kicker rv">عشان نمشي في الوقت</div>
+ <h2 class="rv">وش <em>نحتاج</em> من الإدارة؟</h2>
+ <div class="asks">
+  <div class="glass ask rv"><div class="i">1</div><div><b>اعتماد المحتوى للنشر</b><span>الفيديوهات والتصاميم جاهزة وتنتظر الأوكي</span></div></div>
+  <div class="glass ask rv"><div class="i">2</div><div><b>بطاقة بنكية لحسابات البزنس</b><span>الخطوة الوحيدة الباقية في الحسابات</span></div></div>
+  <div class="glass ask rv"><div class="i">3</div><div><b>سعر الباقة بعد الشهرين المجانية</b><span>عشان التسعير يكون واضح يوم الإطلاق</span></div></div>
+  <div class="glass ask rv"><div class="i">4</div><div><b>ميزانية المشاهير</b><span>عشان نقفل الاتفاقات قبل 13 ديسمبر</span></div></div>
+  <div class="glass ask rv"><div class="i">5</div><div><b>تأكيد تاريخ الإطلاق</b><span>20 ديسمبر، أو نهاية الشهر بحد أقصى</span></div></div>
+  <div class="glass ask rv"><div class="i">6</div><div><b>تفاصيل مكافآت أول 50</b><span>عشان نعلنها بوضوح في مرحلة «كن من الأوائل»</span></div></div>
+ </div>
+</div></section>
+
+<!-- 9. end -->
+<section class="end" id="s-end"><div class="wrap">
+ <img class="logo rv" src="assets/logo.png" alt="eazyBIM">
+ <h1 class="rv">المحتوى جاهز.<br><em>ننتظر الأوكي… وننطلق.</em></h1>
+ <p class="lead rv" style="margin:18px auto 0">كل مراحل مشروعك في منصة وحدة.</p>
+</div></section>
+
+<script>
+/* ===== عدّل الأرقام هنا ===== */
+const READY=[
+ {t:"الانطلاق",p:75,d:"الخطة مكتوبة والتاريخ محدد. باقي: الاعتماد وتأكيد المشاهير."},
+ {t:"التسعير",p:60,d:"عرض الإطلاق محدد (مجانًا شهرين + مزايا لأول 50). باقي: سعر الباقة بعد الشهرين."},
+ {t:"التسويق",p:85,d:"المحتوى والحسابات والحملة جاهزة. باقي: حسابات البزنس وأول نشر."},
+ {t:"التشغيل",p:70,d:"نظام التشغيل انطوّر لاحترافي. الطاقة الشمسية والغاز قيد التطوير."},
+ {t:"التدريب",p:20,d:"سلسلة تعليمية: 2 من 10 مقاطع جاهزة، والباقي مقطع كل يومين."}
+];
+const PHASES=[
+ {n:"الاعتماد",s:1,e:5,goal:"نقفل كل شي قبل ما نطلع للناس.",items:["اعتماد المحتوى الجاهز من الإدارة","تفعيل حسابات البزنس (البطاقة البنكية)","جدولة النشر لكل المنصات","قفل قائمة المشاهير والميزانية"],out:"محتوى معتمد، وحسابات مفعّلة، وجدول نشر جاهز."},
+ {n:"التشويق",s:6,e:11,goal:"نخلّي الناس تسأل: وش هذا؟",items:["نشر يومي: ريلز + بوستر بدون كشف كامل","أسئلة تمس الألم: «وين تروح فلوس مشروعك؟»","تثبيت «من نحن» والهايلايت في البروفايل","أول مشهور يلمّح للمنصة"],out:"أول المتابعين، وتفاعل على الأسئلة."},
+ {n:"كن من الأوائل",s:12,e:18,goal:"نحوّل الفضول لتسجيل.",items:["فتح التسجيل المسبق في الموقع","عرض: مجانًا شهرين، وأول 50 لهم مزايا ومكافآت","المشاهير المحليين يبدؤون الترويج","عدّاد «باقي X مكان» يرفع الحماس"],out:"قائمة مسجّلين قبل يوم الإطلاق."},
+ {n:"يوم الإطلاق",s:19,e:19,launch:true,goal:"ظهور واحد قوي في كل مكان بنفس الوقت.",items:["فتح المنصة للمسجّلين ثم للكل","نشر متزامن في كل الحسابات","الفيديو الرئيسي + منشورات المشاهير بنفس اليوم","فريق يرد على الأسئلة والرسائل مباشرة"],out:"أكبر عدد تسجيلات في يوم واحد."},
+ {n:"التشغيل والقياس",s:20,e:51,goal:"نثبّت المستخدمين، ونقيس، ونحسّن.",items:["سلسلة تعليمية: مقطع كل يومين","متابعة المسجّلين ومساعدتهم في أول مشروع","تقرير أرقام أسبوعي: متابعين، تسجيل، استخدام","تحسين المحتوى حسب اللي ينجح"],out:"مستخدمين نشطين قبل نهاية الشهرين المجانية."}
+];
+/* ========================== */
+const DATES={20:["2–6 ديسمبر","7–12 ديسمبر","13–19 ديسمبر","20 ديسمبر","21 ديسمبر – 20 يناير"],31:["2–6 ديسمبر","7–22 ديسمبر","23–30 ديسمبر","31 ديسمبر","1 يناير – 31 يناير"]};
+let L=20,cur=3;
+function range(p){return DATES[L][PHASES.indexOf(p)]}
+function drawTL(){
+ const tl=document.getElementById('tl');tl.innerHTML="";
+ PHASES.forEach((p,i)=>{const b=document.createElement('button');b.className="ph"+(i===cur?" on":"")+(p.launch?" launch":"");
+  b.innerHTML=`<span class="c">${p.launch?"🚀":i+1}</span><span class="nm">${p.n}</span><span class="dt">${range(p)}</span>`;
+  b.onclick=()=>{cur=i;drawTL()};tl.appendChild(b)});
+ const p=PHASES[cur];
+ document.getElementById('det').innerHTML=`<div><div class="kicker">المرحلة ${cur+1} · ${range(p)}</div><h3>${p.n}</h3><div class="goal">${p.goal}</div><ul>${p.items.map(x=>`<li>${x}</li>`).join("")}</ul></div><div class="side"><h4>النتيجة المتوقعة</h4><p>${p.out}</p></div>`;
+}
+document.querySelectorAll('.switch button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.switch button').forEach(x=>x.classList.remove('on'));b.classList.add('on');L=+b.dataset.l;drawTL()});
+drawTL();
+/* readiness */
+const R=document.getElementById('ready');
+READY.forEach(r=>{R.insertAdjacentHTML('beforeend',`<div class="glass row rv"><div class="t">${r.t}</div><div class="track"><div class="fill" data-w="${r.p}"></div></div><div class="p">${r.p}%</div><div class="d">${r.d}</div></div>`)});
+const avg=Math.round(READY.reduce((a,r)=>a+r.p,0)/READY.length);
+/* gallery tabs */
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tabs button').forEach(x=>x.classList.remove('on'));b.classList.add('on');document.querySelectorAll('.gal').forEach(g=>g.hidden=g.id!==b.dataset.g)});
+/* dots + reveal */
+const secs=[...document.querySelectorAll('section')],dots=document.getElementById('dots');
+secs.forEach(s=>{const a=document.createElement('a');a.href="#"+s.id;dots.appendChild(a)});
+function count(el){const to=+el.dataset.to,plus=el.hasAttribute('data-plus');let t0=null;function st(t){t0=t0||t;const k=Math.min(1,(t-t0)/1200),v=Math.round(to*(1-Math.pow(1-k,3)));el.textContent=(plus?"+":"")+v;if(k<1)requestAnimationFrame(st)}requestAnimationFrame(st)}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const s=e.target;
+ dots.children[secs.indexOf(s)]&&[...dots.children].forEach((d,i)=>d.classList.toggle('on',i===secs.indexOf(s)));
+ if(s.classList.contains('in'))return;s.classList.add('in');
+ s.querySelectorAll('[data-to]').forEach(count);
+ s.querySelectorAll('.fill').forEach(f=>f.style.width=f.dataset.w+"%");
+ if(s.id==="s-ready"){document.getElementById('ringArc').style.strokeDashoffset=314*(1-avg/100);let v=0;const t=setInterval(()=>{v++;document.getElementById('ringTxt').textContent=v+"%";if(v>=avg)clearInterval(t)},22)}
+}),{threshold:.12});
+secs.forEach(s=>io.observe(s));
+addEventListener('scroll',()=>{const h=document.documentElement;document.getElementById('bar').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%"});
+addEventListener('keydown',e=>{const i=secs.findIndex(s=>Math.abs(s.getBoundingClientRect().top)<innerHeight/2);
+ if(["ArrowDown","PageDown"," "].includes(e.key)){e.preventDefault();secs[Math.min(i+1,secs.length-1)].scrollIntoView()}
+ if(["ArrowUp","PageUp"].includes(e.key)){e.preventDefault();secs[Math.max(i-1,0)].scrollIntoView()}});
+</script>
+</body>
+</html>
