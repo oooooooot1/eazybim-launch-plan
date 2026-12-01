@@ -136,6 +136,15 @@ p.lead{font-size:clamp(17px,1.6vw,21px);color:var(--ink2);line-height:1.8;max-wi
 .feedcta span{color:var(--ink2);font-size:14.5px}
 .feedcta em{font-style:normal;flex:none;padding:12px 22px;border-radius:999px;background:var(--navy);color:#fff;font-weight:800}
 @media(max-width:600px){.feedcta{flex-direction:column;align-items:flex-start}}
+.ig{display:grid;grid-template-columns:1fr auto;gap:56px;align-items:center}
+.igst{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.igst div{background:#fff;border:1px solid var(--gray);border-radius:16px;padding:12px 18px;text-align:center;min-width:86px}
+.igst b{display:block;font-size:28px;font-weight:900;background:linear-gradient(90deg,var(--blue),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+.igst span{font-size:13px;color:var(--ink2);font-weight:700}
+.phone{position:relative;width:min(390px,88vw);height:min(800px,84vh);border-radius:46px;background:#0E223C;padding:36px 12px 14px;box-shadow:0 40px 80px -30px rgba(14,34,60,.55),inset 0 0 0 2px #2b3e58}
+.phone iframe{width:100%;height:100%;border:0;border-radius:22px 22px 36px 36px;background:#0b1016;display:block}
+.phone .notch{position:absolute;top:11px;left:50%;transform:translateX(-50%);width:90px;height:16px;border-radius:14px;background:#000;z-index:2;pointer-events:none}
+@media(max-width:900px){.ig{grid-template-columns:1fr;gap:28px;justify-items:center}.igtxt{text-align:center}.igst{justify-content:center}}
 </style>
 </head>
 <body>
@@ -150,7 +159,7 @@ p.lead{font-size:clamp(17px,1.6vw,21px);color:var(--ink2);line-height:1.8;max-wi
  <h1 class="rv">جاهزين…<br><em>والخطة واضحة.</em></h1>
  <p class="lead rv" style="margin-top:18px">وش أنجزنا خلال 15 يوم، ووين وصلت الجاهزية، وكيف بنمشي لين يوم الإطلاق، في خمس مراحل.</p>
  <div class="tag rv"><span class="chip hot">الإطلاق المتوقع: 20 ديسمبر 2026</span><span class="chip">وبحد أقصى نهاية ديسمبر</span><span class="chip">مجانًا شهرين + مزايا لأول 50</span></div>
- <a class="feedbtn rv" href="https://oooooooot1.github.io/eazybim-feed/" target="_blank" rel="noopener">📱 شوف الحساب كامل كأنه نازل ←</a>
+ <a class="feedbtn rv" href="#s-ig">📱 شوف الحساب كامل كأنه نازل ↓</a>
 </div><span class="hint">اسحب للأسفل ↓</span></section>
 
 <!-- 2. summary -->
@@ -196,9 +205,19 @@ p.lead{font-size:clamp(17px,1.6vw,21px);color:var(--ink2);line-height:1.8;max-wi
   <img src="assets/s1.jpg" alt="كن من الأوائل"><img src="assets/s2.jpg" alt="وين تروح فلوس مشروعك"><img src="assets/s3.jpg" alt="بوستر استعارة"><img src="assets/s4.jpg" alt="خط واحد مشروع كامل"><img src="assets/s5.jpg" alt="تعال آخذك في جولة"><img src="assets/s6.jpg" alt="من سبق لبق">
  </div>
 
- <a class="feedcta glass rv" href="https://oooooooot1.github.io/eazybim-feed/" target="_blank" rel="noopener">
-  <div><div class="kicker">معاينة الحساب قبل النشر</div><b>كل المحتوى بالترتيب المقترح، كأنه نازل في انستقرام</b>
-  <span>85 منشور · 25 ريلز · 15 كاروسيل · هايلايت تنفتح كستوري</span></div><em>افتح الحساب ←</em></a>
+</div></section>
+
+
+<!-- account preview (embedded) -->
+<section id="s-ig"><div class="wrap ig">
+ <div class="igtxt">
+  <div class="kicker rv">معاينة الحساب قبل النشر</div>
+  <h2 class="rv">الحساب <em>كأنه نازل</em></h2>
+  <p class="lead rv">كل المحتوى بالترتيب المقترح للنشر. جرّبه داخل الجوال: اضغط أي منشور، اسحب الكاروسيل، شغّل الريلز، وافتح الهايلايت.</p>
+  <div class="igst rv"><div><b>85</b><span>منشور</span></div><div><b>25</b><span>ريلز</span></div><div><b>15</b><span>كاروسيل</span></div><div><b>8</b><span>هايلايت</span></div></div>
+  <a class="feedbtn rv" href="https://oooooooot1.github.io/eazybim-feed/" target="_blank" rel="noopener">افتحه بالشاشة الكاملة ←</a>
+ </div>
+ <div class="phone rv"><div class="notch"></div><iframe src="https://oooooooot1.github.io/eazybim-feed/" title="معاينة حساب eazyBIM" loading="lazy"></iframe></div>
 </div></section>
 
 <!-- 5. platform + partners -->
